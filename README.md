@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/Mohammed-Sadiki"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
   <a href="mailto:sadikimed200405@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <!-- LinkedIn: add your profile link here -->
+  <a href="https://www.linkedin.com/in/sadiki-mohamed/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
 <h2 align="center">Hey 👋, I'm Mohammed Sadiki</h2>
@@ -79,4 +79,5 @@
 ## 🌐 Connect With Me
 
 <a href="https://github.com/Mohammed-Sadiki"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48"></a>
+<a href="https://www.linkedin.com/in/sadiki-mohamed/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48"></a>
 <a href="mailto:sadikimed200405@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="48"></a>
